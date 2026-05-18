@@ -1,0 +1,7 @@
+resource_group_name = "prod-rg"
+location            = "Central India"
+vnet_name           = "prod-vnet"
+subnet_name         = "prod-subnet"
+vm_name             = "prod-vm"
+admin_username      = "azureuser"
+vm_size             = "Standard_B2s"

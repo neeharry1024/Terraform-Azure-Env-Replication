@@ -1,0 +1,7 @@
+resource_group_name = "dev-rg"
+location            = "Central India"
+vnet_name           = "dev-vnet"
+subnet_name         = "dev-subnet"
+vm_name             = "dev-vm"
+admin_username      = "azureuser"
+vm_size             = "Standard_B1s"
